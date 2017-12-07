@@ -1,1 +1,1 @@
-Welcome to the Mailfilter-Outlookplugin wiki!
+[Building SUNET Mailfilter OutlookPlugin](https://github.com/SUNET/Mailfilter-Outlookplugin/wiki/Building)
